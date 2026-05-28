@@ -43,19 +43,19 @@
   },
   "dependencies": {
     "@ai-sdk/provider": "^2.0.0",
-    "uuid": "^11.1.0",
+    "uuid": "^14.0.0",
     "@anthropic-ai/sdk": "0.39.0",
     "@browserbasehq/sdk": "^2.4.0",
     "@google/genai": "^1.22.0",
     "@langchain/openai": "^0.4.4",
-    "@modelcontextprotocol/sdk": "^1.17.2",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "ai": "^5.0.0",
     "devtools-protocol": "^0.0.1464554",
     "fetch-cookie": "^3.1.0",
     "openai": "^4.87.1",
     "pino": "^9.6.0",
     "pino-pretty": "^13.0.0",
-    "ws": "^8.18.0",
+    "ws": "^8.20.1",
     "zod-to-json-schema": "^3.25.0"
   },
   "optionalDependencies": {
